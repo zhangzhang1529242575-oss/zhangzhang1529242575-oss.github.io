@@ -706,7 +706,7 @@ button { font-family: inherit; }
       <p>每条关系带可信度：<b>●</b> 已核实（学校主页/IEEE 传记/博士论文）；<b>◐</b> 较可信（多方资料一致但未逐一核对原始来源）；<b>○</b> 待核实（公开资料不足，图中以稀疏虚线显示）。界面中把鼠标放在关系上可看到依据说明。</p>
 
       <h4>名录标注</h4>
-      <p>图中按公开可核实的称号与职业阶段做了一层标注：<b>资深学者</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，41 人）、<b>其他学者</b>（62 人）、<b>青年学者</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，22 人）。该标注仅用于筛选与导航，<b>不代表学术水平评价或排名</b>；左侧“名录标注”可只看某一类，或一键把青年学者移出主图。</p>
+      <p>图中按公开可核实的称号与职业阶段做了一层标注：<b>资深学者</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，41 人）、<b>中坚学者</b>（职业中段的在职教师与研究人员，62 人）、<b>青年学者</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，22 人）。该标注仅用于筛选与导航，<b>不代表学术水平评价或排名</b>；左侧“名录标注”可只看某一类，或一键把青年学者移出主图。</p>
 
       <h4>收录说明与纠错</h4>
       <p>本图是<b>示例性整理</b>，不是完整名录：优先收录有公开主页、可核实师承或合作关系的学者，因此难免遗漏；头衔、任职与团队信息也可能随时间变化。若发现错误、过时信息或希望补充人物，欢迎通过博客的<a href="https://zhangzhang1529242575-oss.github.io/about/" target="_blank" rel="noopener">「关于」页</a>联系我，我会核对后更新。</p>
@@ -1272,7 +1272,7 @@ window.MOTOR_DATA = {
   };
   const CAREER = {
     senior: { label: "资深学者", color: "#e2e8f0" },
-    mid:    { label: "其他学者", color: "#94a3b8" },
+    mid:    { label: "中坚学者", color: "#94a3b8" },
     early:  { label: "青年学者", color: "#38bdf8" }
   };
   const REGIONS = {
@@ -2101,7 +2101,10 @@ window.MOTOR_DATA = {
     cc.innerHTML = "";
     ["senior", "mid", "early"].forEach((key) => {
       const b = chip(CAREER[key].label, nodes.filter((n) => n.career === key).length, CAREER[key].color, state.careers.has(key), () => {
-        toggle(state.careers, key); state.preset = null; syncPresets(); applyFilters();
+        toggle(state.careers, key);
+        state.preset = null;
+        syncPresets();
+        applyFilters();
       });
       chipRefs.careers.push({ key, b });
       cc.appendChild(b);
