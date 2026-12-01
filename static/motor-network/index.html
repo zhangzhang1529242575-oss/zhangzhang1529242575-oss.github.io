@@ -601,7 +601,7 @@ button { font-family: inherit; }
       </section>
 
       <section>
-        <h2>学者层级 <span class="cnt" id="cntCareers"></span></h2>
+        <h2>名录标注 <span class="cnt" id="cntCareers"></span></h2>
         <div class="chips" id="careerChips"></div>
         <button class="switch" id="youthToggle" data-on="true">青年学者：已显示（点击移出）</button>
       </section>
@@ -628,14 +628,15 @@ button { font-family: inherit; }
         <div class="legend-row"><span class="line dot" style="border-color:#64748b"></span>同团队 · 同机构</div>
         <div class="legend-row"><span class="line dot" style="border-color:#c084fc"></span>同一技术方向</div>
         <div class="legend-row"><span class="line dash" style="border-color:#fb923c"></span>虚线 = 关系待核实</div>
-        <div class="legend-row"><span class="line" style="border-color:rgba(226,232,240,.55)"></span>银环 = 资深（院士 / Fellow / 讲席）</div>
+        <div class="legend-row"><span class="line" style="border-color:rgba(226,232,240,.55)"></span>银环 = 资深学者（院士 / Fellow / 杰青 / 讲席）</div>
         <div class="legend-row"><span class="line dash" style="border-color:#38bdf8"></span>虚线环 = 青年学者</div>
         <div class="legend-note">
           节点颜色：<span style="color:#22d3ee">青</span> 设计 ·
           <span style="color:#fbbf24">黄</span> 驱动 ·
           <span style="color:#a78bfa">紫</span> 控制 ·
           <span style="color:#34d399">绿</span> 系统<br />
-          金环 = 院士；节点大小 = 图中连接数，<b>不代表学术水平</b>。
+          金环 = 院士；节点大小 = 图中连接数，<b>不代表学术水平</b>。<br />
+          名单为示例性整理，并非完整名录；欢迎纠错与补充。
         </div>
       </section>
     </aside>
@@ -704,15 +705,18 @@ button { font-family: inherit; }
       <h4>可信度标记</h4>
       <p>每条关系带可信度：<b>●</b> 已核实（学校主页/IEEE 传记/博士论文）；<b>◐</b> 较可信（多方资料一致但未逐一核对原始来源）；<b>○</b> 待核实（公开资料不足，图中以稀疏虚线显示）。界面中把鼠标放在关系上可看到依据说明。</p>
 
-      <h4>学者层级</h4>
-      <p>为了区分“大牛”和青年学者，图中加了一层编辑标注：<b>资深</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，41 人）、<b>中坚</b>（62 人）、<b>青年</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，22 人）。资深节点带银环（院士仍用金环），青年节点带蓝色虚线环；左侧“学者层级”可只看某一层，或一键把青年移出主图。</p>
+      <h4>名录标注</h4>
+      <p>图中按公开可核实的称号与职业阶段做了一层标注：<b>资深学者</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，41 人）、<b>其他学者</b>（62 人）、<b>青年学者</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，22 人）。该标注仅用于筛选与导航，<b>不代表学术水平评价或排名</b>；左侧“名录标注”可只看某一类，或一键把青年学者移出主图。</p>
+
+      <h4>收录说明与纠错</h4>
+      <p>本图是<b>示例性整理</b>，不是完整名录：优先收录有公开主页、可核实师承或合作关系的学者，因此难免遗漏；头衔、任职与团队信息也可能随时间变化。若发现错误、过时信息或希望补充人物，欢迎通过博客的<a href="https://zhangzhang1529242575-oss.github.io/about/" target="_blank" rel="noopener">「关于」页</a>联系我，我会核对后更新。</p>
 
       <h4>怎么用</h4>
       <ul>
         <li>点 <b>师承脉络</b> 只看导师—学生链；点 <b>中国团队 / 欧洲 / 北美</b> 看区域格局。</li>
         <li>点 <b>集成绕组 / 双端口</b> 进入“曲荣海 → 牛双霞”的二度关系视角。</li>
         <li>选中一位学者后，右侧面板列出导师、学生、合作者与同机构同事，可继续点击漫游。</li>
-        <li>用 <b>学者层级</b> 或“资深学者 / 青年学者”视角，区分资深 PI 与青年学者；点“青年学者：移出主图”可得到一张只有资深/中坚的干净网络。</li>
+        <li>用 <b>名录标注</b> 或“资深学者 / 青年学者”视角筛选；点“青年学者：移出主图”可得到一张不显示青年学者的网络。</li>
         <li>用 <b>布局密度</b> 在“紧凑 / 舒展”之间切换；觉得挤就点“舒展”，想一屏看全就点“紧凑”。</li>
         <li>用主题标签（永磁、无轴承、风电、电动汽车……）交叉筛选，找交叉方向的人。</li>
       </ul>
@@ -765,7 +769,7 @@ window.MOTOR_DATA = {
     /* ---------------- 中国内地 / 香港 ---------------- */
     { id: "cheng_ming", name: "程明", en: "Ming Cheng", label: "程明", org: "东南大学", country: "中国", region: "中国", field: "design", major: true,
       tags: ["永磁电机", "风电", "磁场调制"],
-      note: "东南大学首席教授，IEEE Fellow。永磁电机与风力发电系统，磁通切换与磁场调制电机的重要推动者。" },
+      note: "东南大学首席教授，IEEE Fellow。长期从事永磁电机与风力发电系统、磁通切换与磁场调制电机研究。" },
     { id: "hua_wei", name: "花为", en: "Wei Hua", label: "花为", org: "东南大学", country: "中国", region: "中国", field: "design", major: true, honor: "国家杰青",
       tags: ["永磁电机", "电动汽车", "电磁计算/优化"],
       note: "东南大学教授、电气工程学院院长，国家杰青；程明博士毕业生，2004–2005 年在 Sheffield 联合培养（师从诸自强）。" },
@@ -774,7 +778,7 @@ window.MOTOR_DATA = {
       note: "东南大学教授，国家级青年人才计划入选者；新能源发电与电力电子变换技术。" },
     { id: "tang_renyuan", name: "唐任远", en: "Renyuan Tang", label: "唐任远", org: "沈阳工业大学", country: "中国", region: "中国", field: "design", major: true, badge: "中国工程院院士",
       tags: ["永磁电机", "电磁计算/优化"],
-      note: "中国工程院院士，中国永磁电机研究的奠基性人物之一，著有《现代永磁电机理论与设计》。" },
+      note: "中国工程院院士，长期从事稀土永磁电机研究，著有《现代永磁电机理论与设计》。" },
     { id: "zhang_fengge", name: "张凤阁", en: "Fengge Zhang", label: "张凤阁", org: "沈阳工业大学", country: "中国", region: "中国", field: "design",
       tags: ["永磁电机", "风电"],
       note: "沈阳工业大学教授，国家稀土永磁电机工程技术研究中心主任（唐任远创建），永磁与特种电机。" },
@@ -792,7 +796,7 @@ window.MOTOR_DATA = {
       note: "中国工程院院士，舰船综合电力与电磁发射技术，海军工程大学。" },
     { id: "wang_dong", name: "王东", en: "Dong Wang", label: "王东", org: "海军工程大学", country: "中国", region: "中国", field: "design", major: true,
       tags: ["船舶", "永磁电机", "电磁计算/优化"],
-      note: "海军工程大学教授，舰船大功率多相永磁电机系统；马伟明团队核心成员（2021 年院士增选候选人）。" },
+      note: "海军工程大学教授，从事舰船大功率多相永磁电机系统研究；马伟明团队成员（2021 年院士增选候选人）。" },
     { id: "xia_changliang", name: "夏长亮", en: "Changliang Xia", label: "夏长亮", org: "浙江大学", country: "中国", region: "中国", field: "drive", major: true, badge: "中国工程院院士",
       tags: ["永磁电机", "风电"],
       note: "中国工程院院士，高效能电机系统设计与控制；曾任天津工业大学校长，2025 年见于浙江大学电机系统及其控制研究所成员名单。" },
@@ -900,10 +904,10 @@ window.MOTOR_DATA = {
       note: "深圳大学机电与控制工程学院副教授，平面/直线开关磁阻电机、磁悬浮与精密运动控制，IEEE TIA 副编辑。" },
     { id: "cao_guangzhong", name: "曹广忠", en: "Guangzhong Cao", label: "曹广忠", org: "深圳大学", country: "中国", region: "中国", field: "control", major: true,
       tags: ["磁悬浮", "平面电机", "运动控制"],
-      note: "深圳大学教授，磁悬浮与平面电机控制、精密运动控制，黄苏丹团队的资深合作者。" },
+      note: "深圳大学教授，从事磁悬浮与平面电机控制、精密运动控制研究，与黄苏丹团队长期合作。" },
     { id: "cchan", name: "陈清泉", en: "C. C. Chan", label: "C.C. Chan", org: "香港理工大学", country: "中国", region: "中国香港", field: "system", major: true, badge: "中国工程院院士",
       tags: ["电动汽车", "电机驱动"],
-      note: "香港理工大学杰出讲座教授，中国工程院院士；国际电动汽车与电机驱动领域的重要开拓者。" },
+      note: "香港理工大学杰出讲座教授，中国工程院院士；长期从事电动汽车与电机驱动研究。" },
     { id: "kwcheng", name: "郑家伟", en: "K. W. E. Cheng", label: "K.W.E. Cheng", org: "香港理工大学", country: "中国", region: "中国香港", field: "drive", major: true,
       tags: ["电力电子", "电动汽车"],
       note: "香港理工大学教授，电力电子变换器与电动汽车驱动。" },
@@ -1267,9 +1271,9 @@ window.MOTOR_DATA = {
     system:  { label: "系统 / 诊断", color: "#34d399" }
   };
   const CAREER = {
-    senior: { label: "资深", color: "#e2e8f0" },
-    mid:    { label: "中坚", color: "#94a3b8" },
-    early:  { label: "青年", color: "#38bdf8" }
+    senior: { label: "资深学者", color: "#e2e8f0" },
+    mid:    { label: "其他学者", color: "#94a3b8" },
+    early:  { label: "青年学者", color: "#38bdf8" }
   };
   const REGIONS = {
     "中国": { label: "中国内地", anchor: [300, 480] },
@@ -2163,7 +2167,7 @@ window.MOTOR_DATA = {
     { id: "drive", label: "驱动与控制", sub: "电力电子 + 控制" },
     { id: "dual", label: "集成绕组 / 双端口", sub: "曲荣海 → 牛双霞" },
     { id: "senior", label: "资深学者", sub: "院士 / Fellow / 杰青" },
-    { id: "youth", label: "青年学者", sub: "助理/副教授 · 近十年博士" },
+    { id: "youth", label: "青年学者", sub: "博士约 12 年内 · 优青/青托" },
     { id: "reset", label: "重置视图", sub: "回到初始状态" }
   ];
 
