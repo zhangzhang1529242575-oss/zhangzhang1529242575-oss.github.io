@@ -558,7 +558,7 @@ button { font-family: inherit; }
       </div>
     </div>
     <div class="stats">
-      <div class="stat"><b id="statNodes">125</b><span>学者</span></div>
+      <div class="stat"><b id="statNodes">144</b><span>学者</span></div>
       <div class="stat"><b id="statLinks">—</b><span>关系</span></div>
       <div class="stat"><b id="statOrgs">—</b><span>机构</span></div>
       <div class="stat"><b id="statCountries">—</b><span>国家 / 地区</span></div>
@@ -591,7 +591,8 @@ button { font-family: inherit; }
         <h2>布局密度</h2>
         <div class="chips" id="layoutChips">
           <button class="chip density-btn" data-layout="compact" data-on="false"><span class="tick">✓</span><span class="lab">紧凑</span></button>
-          <button class="chip density-btn" data-layout="spacious" data-on="true"><span class="tick">✓</span><span class="lab">舒展</span></button>
+          <button class="chip density-btn" data-layout="standard" data-on="true"><span class="tick">✓</span><span class="lab">标准</span></button>
+          <button class="chip density-btn" data-layout="spacious" data-on="false"><span class="tick">✓</span><span class="lab">舒展</span></button>
         </div>
       </section>
 
@@ -659,7 +660,7 @@ button { font-family: inherit; }
         <ul>
           <li><b>WEMPEC</b> Novotny 与 Lipo 创建；Lipo → Toliyat / Longya Xu / 曲荣海</li>
           <li><b>中国永磁</b> 唐任远 → 沈工大；程明 → 花为；贺益康 → 年珩；深大 潘剑飞/黄苏丹（平面电机）</li>
-          <li><b>香港 / 双端口</b> 理大 诸自强、牛双霞、邹国棠、陈清泉 · 港大 许树源 · 城大 刘春华、江朝强</li>
+          <li><b>港澳 / 双端口</b> 理大 诸自强、牛双霞、邹国棠、陈清泉 · 城大 谢智刚、刘春华 · 澳大 林智声</li>
         </ul>
         <p>悬停显示姓名 · 滚轮放大 · 点击展开关系</p>
       </div>
@@ -706,7 +707,7 @@ button { font-family: inherit; }
       <p>每条关系带可信度：<b>●</b> 已核实（学校主页/IEEE 传记/博士论文）；<b>◐</b> 较可信（多方资料一致但未逐一核对原始来源）；<b>○</b> 待核实（公开资料不足，图中以稀疏虚线显示）。界面中把鼠标放在关系上可看到依据说明。</p>
 
       <h4>名录标注</h4>
-      <p>图中按公开可核实的称号与职业阶段做了一层标注：<b>资深学者</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，41 人）、<b>中坚学者</b>（职业中段的在职教师与研究人员，62 人）、<b>青年学者</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，22 人）。该标注仅用于筛选与导航，<b>不代表学术水平评价或排名</b>；左侧“名录标注”可只看某一类，或一键把青年学者移出主图。</p>
+      <p>图中按公开可核实的称号与职业阶段做了一层标注：<b>资深学者</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，43 人）、<b>中坚学者</b>（职业中段的在职教师与研究人员，74 人）、<b>青年学者</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，27 人）。该标注仅用于筛选与导航，<b>不代表学术水平评价或排名</b>；左侧“名录标注”可只看某一类，或一键把青年学者移出主图。</p>
 
       <h4>收录说明与纠错</h4>
       <p>本图是<b>示例性整理</b>，不是完整名录：优先收录有公开主页、可核实师承或合作关系的学者，因此难免遗漏；头衔、任职与团队信息也可能随时间变化。若发现错误、过时信息或希望补充人物，欢迎通过博客的<a href="https://zhangzhang1529242575-oss.github.io/about/" target="_blank" rel="noopener">「关于」页</a>联系我，我会核对后更新。</p>
@@ -717,7 +718,7 @@ button { font-family: inherit; }
         <li>点 <b>集成绕组 / 双端口</b> 进入“曲荣海 → 牛双霞”的二度关系视角。</li>
         <li>选中一位学者后，右侧面板列出导师、学生、合作者与同机构同事，可继续点击漫游。</li>
         <li>用 <b>名录标注</b> 或“资深学者 / 青年学者”视角筛选；点“青年学者：移出主图”可得到一张不显示青年学者的网络。</li>
-        <li>用 <b>布局密度</b> 在“紧凑 / 舒展”之间切换；觉得挤就点“舒展”，想一屏看全就点“紧凑”。</li>
+        <li>用 <b>布局密度</b> 在“紧凑 / 标准 / 舒展”之间切换；觉得挤就点“舒展”，想一屏看全就点“紧凑”。</li>
         <li>用主题标签（永磁、无轴承、风电、电动汽车……）交叉筛选，找交叉方向的人。</li>
       </ul>
 
@@ -754,14 +755,15 @@ window.MOTOR_DATA = {
       "hameyer_kay", "bolognani_silverio", "bianchi_nicola", "lomonova_elena", "pyrhonen_juha",
       "blaabjerg_frede", "kennel_ralph", "briz_fernando",
       "lipo", "novotny", "jahns", "lorenz", "toliyat", "kirtley", "elrefaie", "ionel", "emadi", "xu_longya",
-      "rahman", "sul"
+      "rahman", "sul", "tse_ck", "chung_sh"
     ],
     // 青年：博士毕业约 12 年内，或入选优青/青托等青年人才计划
     earlyIds: [
       "jiang_mingyuan", "jiang_chaoqiang", "huang_sudan", "jiang_dong", "zheng_zedong", "zhang_pinjia",
       "li_dawei", "wang_yunchong", "zhang_guoqiang", "wang_can", "hong_yue", "deng_fujin",
       "luo_yixiao", "luo_cheng", "kong_wubin", "zhang_hengliang", "tan_qiang", "xu_lei",
-      "hu_yashan", "jia_shaofeng", "ding_dawei", "yuan_xin"
+      "hu_yashan", "jia_shaofeng", "ding_dawei", "yuan_xin", "zuo_yuefei",
+      "liu_kai_seu", "cai_shun", "wang_qiwei", "liao_wu"
     ]
   },
 
@@ -945,6 +947,12 @@ window.MOTOR_DATA = {
     { id: "wang_kai", name: "王凯", en: "Kai Wang", label: "王凯", org: "南京航空航天大学", country: "中国", region: "中国", field: "design", major: true,
       tags: ["永磁电机", "多相/容错", "航空/船舶"],
       note: "南京航空航天大学教授、江苏特聘教授；多相/容错永磁电机，曾于 Sheffield 跟随诸自强从事博士后/第二博士研究。" },
+    { id: "zuo_yuefei", name: "左月飞", en: "Yuefei Zuo", label: "左月飞", org: "南京航空航天大学", country: "中国", region: "中国", field: "control", major: true,
+      tags: ["开绕组电机", "伺服系统", "自抗扰控制"],
+      note: "南京航空航天大学教授（2016 年博士），开绕组永磁电机驱动、自抗扰控制与双三相容错伺服。" },
+    { id: "cao_ruiwu", name: "曹瑞武", en: "Ruiwu Cao", label: "曹瑞武", org: "南京航空航天大学", country: "中国", region: "中国", field: "drive",
+      tags: ["直线电机", "航空航天", "电力推进"],
+      note: "南京航空航天大学教授，航空航天电源与电力推进、直线/特种电机驱动。" },
 
     { id: "luo_yixiao", name: "罗伊逍", en: "Yixiao Luo", label: "罗伊逍", org: "华中科技大学", country: "中国", region: "中国", field: "drive",
       tags: ["永磁电机", "模型预测", "容错控制"],
@@ -976,6 +984,58 @@ window.MOTOR_DATA = {
     { id: "yuan_xin", name: "袁鑫", en: "Xin Yuan", label: "袁鑫", org: "思克莱德大学", country: "英国", region: "欧洲", field: "drive",
       tags: ["多相电机", "模型预测", "容错控制"],
       note: "英国思克莱德大学 Chancellor's Fellow（Senior Lecturer），2025 年起；多相电机驱动、MPC 与容错控制，曾在 PolyU、Aberdeen、Nottingham 工作。" },
+
+    { id: "sun_dan", name: "孙丹", en: "Dan Sun", label: "孙丹", org: "浙江大学", country: "中国", region: "中国", field: "control",
+      tags: ["风电", "电机系统"],
+      note: "浙江大学教授，可再生能源并网控制与电机系统控制。" },
+    { id: "yang_huan", name: "杨欢", en: "Huan Yang", label: "杨欢", org: "浙江大学", country: "中国", region: "中国", field: "drive",
+      tags: ["高效电机", "电驱系统"],
+      note: "浙江大学教授，高效能电机系统与电力电子/电驱动。" },
+    { id: "yu_yong", name: "于泳", en: "Yong Yu", label: "于泳", org: "哈尔滨工业大学", country: "中国", region: "中国", field: "drive",
+      tags: ["感应电机", "伺服系统"],
+      note: "哈尔滨工业大学教授，感应电机高速弱磁、大功率驱动与伺服控制。" },
+    { id: "xiao_xi", name: "肖曦", en: "Xi Xiao", label: "肖曦", org: "清华大学", country: "中国", region: "中国", field: "control",
+      tags: ["永磁电机", "伺服系统"],
+      note: "清华大学教授，永磁同步电机高性能控制与伺服应用。" },
+    { id: "wang_xiaoyuan", name: "王晓远", en: "Xiaoyuan Wang", label: "王晓远", org: "天津大学", country: "中国", region: "中国", field: "design",
+      tags: ["永磁电机", "电动汽车"],
+      note: "天津大学教授、电气工程系副主任，永磁电机设计与电动汽车驱动。" },
+    { id: "zhang_qi_shu", name: "张琪", en: "Qi Zhang", label: "张琪", org: "上海大学", country: "中国", region: "中国", field: "design",
+      tags: ["永磁电机", "热管理"],
+      note: "上海大学教授，永磁电机设计与温升/多物理场分析。" },
+    { id: "zhao_wenliang", name: "赵文良", en: "Wenliang Zhao", label: "赵文良", org: "山东大学", country: "中国", region: "中国", field: "design",
+      tags: ["永磁电机", "风电"],
+      note: "山东大学教授、电机与电器研究所所长，高品质电机与新能源发电。" },
+    { id: "liu_kai_seu", name: "刘凯", en: "Kai Liu", label: "刘凯", org: "东南大学", country: "中国", region: "中国", field: "control",
+      tags: ["永磁电机", "伺服系统", "飞轮"],
+      note: "东南大学副教授，永磁电机驱动、伺服与飞轮/CMG 系统。" },
+    { id: "cai_shun", name: "蔡顺", en: "Shun Cai", label: "蔡顺", org: "浙江大学", country: "中国", region: "中国", field: "design",
+      tags: ["电机设计", "电机驱动"],
+      note: "浙江大学百人计划研究员，电机及其驱动，沈建新团队成员。" },
+    { id: "wang_qiwei", name: "王奇维", en: "Qiwei Wang", label: "王奇维", org: "哈尔滨工业大学", country: "中国", region: "中国", field: "control",
+      tags: ["永磁电机", "同步磁阻", "参数辨识"],
+      note: "哈尔滨工业大学副教授，永磁/同步磁阻电机驱动与参数辨识。" },
+    { id: "liao_wu", name: "廖武", en: "Wu Liao", label: "廖武", org: "湖南大学", country: "中国", region: "中国", field: "design",
+      tags: ["多三相", "高速电机", "风电"],
+      note: "湖南大学副教授，多三相永磁风力发电与高速永磁电机。" },
+    { id: "wang_zheng", name: "王政", en: "Zheng Wang", label: "王政", org: "东南大学", country: "中国", region: "中国", field: "drive",
+      tags: ["电力电子", "并网变流", "电机驱动"],
+      note: "东南大学教授，电力电子变换、并网变流与电机驱动。" },
+    { id: "tse_ck", name: "谢智刚", en: "C. K. Michael Tse", label: "C.K. Tse", org: "香港城市大学", country: "中国", region: "中国香港", field: "drive",
+      tags: ["电力电子", "非线性系统"],
+      note: "香港城市大学讲座教授，IEEE Fellow；电力电子变换器与非线性系统。" },
+    { id: "chung_sh", name: "钟树鸿", en: "S. H. Henry Chung", label: "S.H. Chung", org: "香港城市大学", country: "中国", region: "中国香港", field: "drive",
+      tags: ["电力电子", "可再生能源"],
+      note: "香港城市大学讲座教授，IEEE Fellow；电力电子、可再生能源与智能能源系统。" },
+    { id: "lam_cs", name: "林智声", en: "Chi-Seng Lam", label: "林智声", org: "澳门大学", country: "中国", region: "中国澳门", field: "drive",
+      tags: ["电力电子", "无线输电"],
+      note: "澳门大学教授，电力电子变换器、无线输电与太阳能系统。" },
+    { id: "wong_mc", name: "黄民聪", en: "Man-Chung Wong", label: "黄民聪", org: "澳门大学", country: "中国", region: "中国澳门", field: "drive",
+      tags: ["电力电子", "电能质量"],
+      note: "澳门大学教授，电力电子变换器与电能质量。" },
+    { id: "li_xiaodong", name: "李晓东", en: "Xiaodong Li", label: "李晓东", org: "澳门科技大学", country: "中国", region: "中国澳门", field: "drive",
+      tags: ["电力电子", "电动汽车"],
+      note: "澳门科技大学教授，高频变换器与电动汽车电力电子。" },
 
     /* ---------------- 欧洲 ---------------- */
     { id: "zhu_zq", name: "诸自强", en: "Zi-Qiang Zhu", label: "Z.Q. Zhu", org: "香港理工大学", country: "中国", region: "中国香港", field: "design", major: true,
@@ -1161,6 +1221,7 @@ window.MOTOR_DATA = {
     { s: "howe_david", t: "zhu_zq", type: "advise", conf: "med", note: "Sheffield 博士，此后长期同组合作" },
     { s: "zhu_zq", t: "wu_lijian", type: "advise", conf: "high", note: "2008–2011 年 Sheffield 博士，诸自强指导" },
     { s: "gerada_chris", t: "huang_xiaoyan", type: "advise", conf: "med", note: "2008 年 Nottingham 博士，与 Gerada 合作发表（师承据公开履历推断）" },
+    { s: "zou_jibin", t: "liu_kai_seu", type: "advise", conf: "high", note: "哈工大博士，师从邹继斌" },
     { s: "zhu_zq", t: "hu_yashan", type: "advise", conf: "med", note: "2016 年 Sheffield 博士，诸自强团队" },
     { s: "qu_ronghai", t: "jia_shaofeng", type: "advise", conf: "med", note: "2017 年华科博士，曲荣海团队" },
     { s: "xu_dianguo", t: "luo_cheng", type: "advise", conf: "med", note: "2021 年哈工大博士（徐殿国/于泳团队）" },
@@ -1199,6 +1260,12 @@ window.MOTOR_DATA = {
     { s: "wang_yunchong", t: "nian_heng", type: "team", conf: "high", note: "浙大电机系统及其控制研究所同事" },
     { s: "zhang_guoqiang", t: "xu_dianguo", type: "team", conf: "med", note: "哈工大电力电子与电力传动研究所" },
     { s: "wang_kai", t: "zhang_zhuoran", type: "team", conf: "high", note: "南航自动化学院同事" },
+    { s: "cai_shun", t: "shen_jianxin", type: "team", conf: "high", note: "浙大沈建新团队" },
+    { s: "liao_wu", t: "huang_shoudao", type: "team", conf: "high", note: "湖南大学风电/特种电机团队" },
+    { s: "sun_dan", t: "nian_heng", type: "team", conf: "high", note: "浙大电机系统及其控制研究所同事" },
+    { s: "yu_yong", t: "xu_dianguo", type: "team", conf: "high", note: "哈工大电力电子与电力传动研究所" },
+    { s: "xiao_xi", t: "li_yongdong", type: "team", conf: "med", note: "清华电机系同事" },
+    { s: "lam_cs", t: "wong_mc", type: "team", conf: "high", note: "澳门大学电力电子团队" },
     { s: "zhang_hengliang", t: "hua_wei", type: "team", conf: "med", note: "东南大学花为团队（电动载运电驱）" },
     { s: "tan_qiang", t: "deng_zhiquan", type: "team", conf: "med", note: "南航高速/磁悬浮团队" },
     { s: "xu_lei", t: "zhao_wenxiang", type: "team", conf: "high", note: "江苏大学容错/特种电机团队" },
@@ -1226,6 +1293,8 @@ window.MOTOR_DATA = {
     { s: "jiang_dong", t: "zhao_zhengming", type: "collab", conf: "med", note: "清华电气团队" },
     { s: "zhao_wenxiang", t: "cheng_ming", type: "collab", conf: "med", note: "容错永磁电机合作" },
     { s: "wu_lijian", t: "huang_xiaoyan", type: "collab", conf: "high", note: "浙大电机团队，长期共同发表" },
+    { s: "tse_ck", t: "chung_sh", type: "collab", conf: "high", note: "香港城市大学同事" },
+    { s: "wang_zheng", t: "cheng_ming", type: "collab", conf: "high", note: "东南大学同事，合著《矢量磁路理论》" },
     { s: "pan_jianfei", t: "huang_sudan", type: "collab", conf: "high", note: "深大机电学院同事，平面电机/运动控制合作" },
     { s: "zhang_guoqiang", t: "wang_gaolin", type: "collab", conf: "high", note: "合著无位置传感器控制专著，长期合作" },
     { s: "wang_kai", t: "zhu_zq", type: "collab", conf: "high", note: "2010–2013 年 Sheffield 博士后/第二博士，师从诸自强" },
@@ -1277,10 +1346,11 @@ window.MOTOR_DATA = {
   };
   const REGIONS = {
     "中国": { label: "中国内地", anchor: [300, 480] },
-    "中国香港": { label: "中国香港", anchor: [720, 760] },
+    "中国香港": { label: "中国香港", anchor: [700, 740] },
+    "中国澳门": { label: "中国澳门", anchor: [930, 850] },
     "欧洲": { label: "欧洲 / 英国", anchor: [760, 220] },
     "北美": { label: "北美", anchor: [1120, 480] },
-    "亚太": { label: "亚太（日韩澳）", anchor: [980, 900] }
+    "亚太": { label: "亚太（日韩澳）", anchor: [1200, 980] }
   };
   const EDGES = {
     advise: { label: "师承", color: "#fb923c", priority: 5 },
@@ -1392,7 +1462,7 @@ window.MOTOR_DATA = {
     return e;
   }
 
-  const REGION_TINT = { "中国": "#38bdf8", "中国香港": "#fb7185", "欧洲": "#818cf8", "北美": "#34d399", "亚太": "#fbbf24" };
+  const REGION_TINT = { "中国": "#38bdf8", "中国香港": "#fb7185", "中国澳门": "#e879f9", "欧洲": "#818cf8", "北美": "#34d399", "亚太": "#fbbf24" };
   const regionTags = [];
   const glowDefs = el("defs");
   svg.insertBefore(glowDefs, svg.firstChild);
@@ -1479,13 +1549,18 @@ window.MOTOR_DATA = {
       link: { advise: 0.10, collab: 0.07, team: 0.08, topic: 0.06, org: 0.05 },
       rest: { advise: 120, collab: 148, team: 96, topic: 140, org: 84 }
     },
+    standard: {
+      charge: 1400, regionK: 0.006, pad: 9,
+      link: { advise: 0.090, collab: 0.063, team: 0.072, topic: 0.054, org: 0.045 },
+      rest: { advise: 130, collab: 161, team: 104, topic: 152, org: 91 }
+    },
     spacious: {
       charge: 2000, regionK: 0.006, pad: 10,
       link: { advise: 0.080, collab: 0.056, team: 0.064, topic: 0.048, org: 0.040 },
       rest: { advise: 143, collab: 176, team: 114, topic: 166, org: 100 }
     }
   };
-  let layout = LAYOUTS.spacious;
+  let layout = LAYOUTS.standard;
 
   function mulberry32(a) {
     return function () {
@@ -1497,9 +1572,9 @@ window.MOTOR_DATA = {
   }
   const rnd = mulberry32(20261104);
 
-  let savedLayout = "spacious";
-  try { savedLayout = localStorage.getItem("motor-layout") || "spacious"; } catch (e) { /* file:// 可能禁用 */ }
-  layout = LAYOUTS[savedLayout] || LAYOUTS.spacious;
+  let savedLayout = "standard";
+  try { savedLayout = localStorage.getItem("motor-layout-v2") || "standard"; } catch (e) { /* file:// 可能禁用 */ }
+  layout = LAYOUTS[savedLayout] || LAYOUTS.standard;
 
   nodes.forEach((n) => {
     const a = REGIONS[n.region] ? REGIONS[n.region].anchor : [700, 450];
@@ -1909,7 +1984,7 @@ window.MOTOR_DATA = {
 
   function relayout(name) {
     layout = LAYOUTS[name] || LAYOUTS.spacious;
-    try { localStorage.setItem("motor-layout", name); } catch (e) { /* ignore */ }
+    try { localStorage.setItem("motor-layout-v2", name); } catch (e) { /* ignore */ }
     document.querySelectorAll(".density-btn").forEach((b) => {
       b.dataset.on = b.dataset.layout === name ? "true" : "false";
     });
@@ -1931,8 +2006,9 @@ window.MOTOR_DATA = {
   }
 
   function initDensity() {
+    const current = layout === LAYOUTS.compact ? "compact" : layout === LAYOUTS.standard ? "standard" : "spacious";
     document.querySelectorAll(".density-btn").forEach((b) => {
-      b.dataset.on = b.dataset.layout === (layout === LAYOUTS.compact ? "compact" : "spacious") ? "true" : "false";
+      b.dataset.on = b.dataset.layout === current ? "true" : "false";
       b.addEventListener("click", () => relayout(b.dataset.layout));
     });
   }
