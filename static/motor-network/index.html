@@ -558,7 +558,7 @@ button { font-family: inherit; }
       </div>
     </div>
     <div class="stats">
-      <div class="stat"><b id="statNodes">144</b><span>学者</span></div>
+      <div class="stat"><b id="statNodes">145</b><span>学者</span></div>
       <div class="stat"><b id="statLinks">—</b><span>关系</span></div>
       <div class="stat"><b id="statOrgs">—</b><span>机构</span></div>
       <div class="stat"><b id="statCountries">—</b><span>国家 / 地区</span></div>
@@ -691,7 +691,7 @@ button { font-family: inherit; }
       <h4>收录范围</h4>
       <ul>
         <li>三个相互咬合的方向：<b>电机本体设计</b>（电磁/热/结构）、<b>驱动</b>（电力电子与系统）、<b>控制</b>（无位置传感器、MPC、伺服等）。</li>
-        <li>以高校/研究所课题组为主，兼收少量产业界代表人物；覆盖中国内地与香港、欧洲/英国、北美、日韩澳。</li>
+        <li>以高校/研究所课题组为主，兼收少量产业界代表人物；覆盖中国内地与香港、澳门、欧洲/英国、北美、日韩澳新。</li>
         <li>每人给出机构、主要方向、2–3 个主题标签与一句研究特色说明。</li>
       </ul>
 
@@ -707,7 +707,7 @@ button { font-family: inherit; }
       <p>每条关系带可信度：<b>●</b> 已核实（学校主页/IEEE 传记/博士论文）；<b>◐</b> 较可信（多方资料一致但未逐一核对原始来源）；<b>○</b> 待核实（公开资料不足，图中以稀疏虚线显示）。界面中把鼠标放在关系上可看到依据说明。</p>
 
       <h4>名录标注</h4>
-      <p>图中按公开可核实的称号与职业阶段做了一层标注：<b>资深学者</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，43 人）、<b>中坚学者</b>（职业中段的在职教师与研究人员，74 人）、<b>青年学者</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，27 人）。该标注仅用于筛选与导航，<b>不代表学术水平评价或排名</b>；左侧“名录标注”可只看某一类，或一键把青年学者移出主图。</p>
+      <p>图中按公开可核实的称号与职业阶段做了一层标注：<b>资深学者</b>（院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授，43 人）、<b>中坚学者</b>（职业中段的在职教师与研究人员，75 人）、<b>青年学者</b>（博士毕业约 12 年内，或入选优青/青托等青年人才计划，27 人）。该标注仅用于筛选与导航，<b>不代表学术水平评价或排名</b>；左侧“名录标注”可只看某一类，或一键把青年学者移出主图。</p>
 
       <h4>收录说明与纠错</h4>
       <p>本图是<b>示例性整理</b>，不是完整名录：优先收录有公开主页、可核实师承或合作关系的学者，因此难免遗漏；头衔、任职与团队信息也可能随时间变化。若发现错误、过时信息或希望补充人物，欢迎通过博客的<a href="https://zhangzhang1529242575-oss.github.io/about/" target="_blank" rel="noopener">「关于」页</a>联系我，我会核对后更新。</p>
@@ -745,7 +745,7 @@ window.MOTOR_DATA = {
       "lipo", "jahns", "kirtley", "emadi", "toliyat",
       "zhu_zq", "gerada_chris", "bolognani_silverio", "bianchi_nicola", "hameyer_kay", "pyrhonen_juha",
       "tang_renyuan", "ma_weiming", "xia_changliang", "cheng_ming", "qu_ronghai", "niu_shuangxia", "chau_kt",
-      "cchan", "liu_chunhua", "huang_sudan", "li_yongdong", "he_yikang", "xu_dianguo", "rahman", "sul"
+      "cchan", "liu_chunhua", "huang_sudan", "li_yongdong", "he_yikang", "xu_dianguo", "rahman", "sul", "lee_cht"
     ],
     // 资深：院士 / IEEE Fellow / 国家杰青 / 讲席或荣休教授（编辑判断）
     seniorIds: [
@@ -1037,6 +1037,10 @@ window.MOTOR_DATA = {
       tags: ["电力电子", "电动汽车"],
       note: "澳门科技大学教授，高频变换器与电动汽车电力电子。" },
 
+    { id: "lee_cht", name: "Christopher H. T. Lee", en: "Christopher H. T. Lee", label: "C.H.T. Lee", org: "南洋理工大学", country: "新加坡", region: "亚太", field: "design",
+      tags: ["磁场调制", "电动汽车", "可再生能源"],
+      note: "南洋理工大学副教授（2024 年长聘），2016 年港大博士（邹国棠、陈清泉共同指导），曾在 MIT 从事博士后；磁场调制/无永磁电机、双端口电机与电动汽车驱动。" },
+
     /* ---------------- 欧洲 ---------------- */
     { id: "zhu_zq", name: "诸自强", en: "Zi-Qiang Zhu", label: "Z.Q. Zhu", org: "香港理工大学", country: "中国", region: "中国香港", field: "design", major: true,
       tags: ["永磁电机", "电动汽车", "电磁计算/优化"],
@@ -1222,6 +1226,8 @@ window.MOTOR_DATA = {
     { s: "zhu_zq", t: "wu_lijian", type: "advise", conf: "high", note: "2008–2011 年 Sheffield 博士，诸自强指导" },
     { s: "gerada_chris", t: "huang_xiaoyan", type: "advise", conf: "med", note: "2008 年 Nottingham 博士，与 Gerada 合作发表（师承据公开履历推断）" },
     { s: "zou_jibin", t: "liu_kai_seu", type: "advise", conf: "high", note: "哈工大博士，师从邹继斌" },
+    { s: "chau_kt", t: "lee_cht", type: "advise", conf: "high", note: "2016 年香港大学博士，邹国棠、陈清泉共同指导" },
+    { s: "cchan", t: "lee_cht", type: "advise", conf: "high", note: "与邹国棠共同指导其博士研究" },
     { s: "zhu_zq", t: "hu_yashan", type: "advise", conf: "med", note: "2016 年 Sheffield 博士，诸自强团队" },
     { s: "qu_ronghai", t: "jia_shaofeng", type: "advise", conf: "med", note: "2017 年华科博士，曲荣海团队" },
     { s: "xu_dianguo", t: "luo_cheng", type: "advise", conf: "med", note: "2021 年哈工大博士（徐殿国/于泳团队）" },
@@ -1295,6 +1301,9 @@ window.MOTOR_DATA = {
     { s: "wu_lijian", t: "huang_xiaoyan", type: "collab", conf: "high", note: "浙大电机团队，长期共同发表" },
     { s: "tse_ck", t: "chung_sh", type: "collab", conf: "high", note: "香港城市大学同事" },
     { s: "wang_zheng", t: "cheng_ming", type: "collab", conf: "high", note: "东南大学同事，合著《矢量磁路理论》" },
+    { s: "lee_cht", t: "kirtley", type: "collab", conf: "high", note: "MIT 博士后，James Kirtley 课题组" },
+    { s: "lee_cht", t: "liu_chunhua", type: "collab", conf: "high", note: "合作发表多篇论文（含 IEEE Proc. 电动车综述）" },
+    { s: "lee_cht", t: "jiang_chaoqiang", type: "collab", conf: "med", note: "合作发表无线充电综述" },
     { s: "pan_jianfei", t: "huang_sudan", type: "collab", conf: "high", note: "深大机电学院同事，平面电机/运动控制合作" },
     { s: "zhang_guoqiang", t: "wang_gaolin", type: "collab", conf: "high", note: "合著无位置传感器控制专著，长期合作" },
     { s: "wang_kai", t: "zhu_zq", type: "collab", conf: "high", note: "2010–2013 年 Sheffield 博士后/第二博士，师从诸自强" },
@@ -1350,7 +1359,7 @@ window.MOTOR_DATA = {
     "中国澳门": { label: "中国澳门", anchor: [930, 850] },
     "欧洲": { label: "欧洲 / 英国", anchor: [760, 220] },
     "北美": { label: "北美", anchor: [1120, 480] },
-    "亚太": { label: "亚太（日韩澳）", anchor: [1200, 980] }
+    "亚太": { label: "亚太（日韩澳新）", anchor: [1200, 980] }
   };
   const EDGES = {
     advise: { label: "师承", color: "#fb923c", priority: 5 },
